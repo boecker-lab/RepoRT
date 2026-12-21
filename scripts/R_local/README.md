@@ -4,13 +4,13 @@ Using the scripts in this folder is deprecated, instead use the docker container
 
 1. Download the preprocessing docker container:
 ```shell
-docker pull ghcr.io/michaelwitting/repo_rt_preprocessing:latest
+docker pull ghcr.io/boecker-lab/repo_rt_preprocessing:latest
 ```
 2. Run scripts from within the RepoRT main directory:
 ```shell
 docker run -v $(pwd)/scripts:/scripts -v $(pwd)/example:/example -v $(pwd)/resources:/resources \
            -v $(pwd)/raw_data:/raw_data -v $(pwd)/processed_data:/processed_data \
-           ghcr.io/michaelwitting/repo_rt_preprocessing:latest Rscript scripts/R_ci/compounds_standardize.R <dataset ID(s)>
+           ghcr.io/boecker-lab/repo_rt_preprocessing:latest Rscript scripts/R_ci/compounds_standardize.R <dataset ID(s)>
 ```
   - the `-v`-settings allow the docker container to access your RepoRT files/scripts
   - on windows, replace `$(pwd)` with `%cd%` (when using `cmd`) or `${PWD}` (when using PowerShell)
