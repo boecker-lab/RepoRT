@@ -1,0 +1,2 @@
+id	name	formula	rt	smiles.std	inchi.std	inchikey.std	classyfire.kingdom	classyfire.superclass	classyfire.class	classyfire.subclass	classyfire.level5	classyfire.level6	comment
+draft_37779782_00001	bla	C2H6	1.2	CC	InChI=1S/C2H6/c1-2/h1-2H3	OTMSDBZUPAUEDD-UHFFFAOYSA-N	Organic compounds (CHEMONTID:0000000)	Hydrocarbons (CHEMONTID:0002837)	Saturated hydrocarbons (CHEMONTID:0004474)	Alkanes (CHEMONTID:0002500)	NA (NA)	NA (NA)	
