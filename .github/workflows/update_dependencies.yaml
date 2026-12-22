@@ -34,10 +34,8 @@ jobs:
       run: |
         git config --global user.email 'actions@github.com'
         git config --global user.name 'Github Actions'
-        # Use LFS storage of main repository: no push access to fork LFS storage
         git add renv.lock renv .Rprofile
         git commit -m "Update renv"
-        git lfs push origin HEAD # first push LFS, otherwise failure because of lfs.url
         git push origin HEAD
 
     - name: Debug with tmate on failure

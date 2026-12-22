@@ -47,8 +47,6 @@ jobs:
     steps:
     - name: Checkout repository
       uses: actions/checkout@v3
-      with:
-         lfs: true
 
     - name: List all files for selected datasets
       run: |
@@ -127,5 +125,4 @@ jobs:
           - compute descriptors: ${{ inputs.do_descriptors }}
           - compute fingerprints: ${{ inputs.do_fingerprints }}
           - standardize metadata: ${{ inputs.do_metadata }}"
-        git lfs push origin HEAD # first push LFS, otherwise failure because of lfs.url
         git push origin HEAD

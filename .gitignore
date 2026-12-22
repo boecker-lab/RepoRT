@@ -3,3 +3,6 @@
 .RData
 .Ruserdata
 *.xlsx
+# too large for git (>100 MB); distributed as release asset instead:
+# https://github.com/boecker-lab/RepoRT/releases/download/v1.0/0186_descriptors_canonical_success.tsv
+processed_data/0186/0186_descriptors_canonical_success.tsv

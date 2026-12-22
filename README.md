@@ -70,3 +70,6 @@ On October 24, 2023 Git LFS was disabled for the majority of the contents of Rep
 If you still have a version of RepoRT from before that date, it might be necessary to ["force-pull" the repository](https://stackoverflow.com/a/8888015).
 Alternatively, simply clone/download the repository again, if experiencing difficulties.
 A mapping from old to new commit hashes is available [here](https://github.com/boecker-lab/RepoRT/blob/master/resources/migration_commit_mapping.tsv).
+
+Git LFS is no longer used in RepoRT at all.
+The only file that was still stored via LFS, `processed_data/0186/0186_descriptors_canonical_success.tsv` (~150 MB, too large for a regular Git file on GitHub), is not part of the repository anymore; it can be downloaded as a [release asset](https://github.com/boecker-lab/RepoRT/releases/download/v1.0/0186_descriptors_canonical_success.tsv).
