@@ -127,6 +127,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
 0434_00234		C8H14O4	10.3		missing SMILES		
 0434_00237		C13H16N2O2	10.4		missing SMILES		
 0434_00238		C8H8O4	10.5		missing SMILES		
+0434_00239	Tryptophol	C10H11NO	10.7		missing SMILES		
 0434_00240		C10H9NO2	10.7		missing SMILES		
 0434_00243		C14H6O8	11.4		missing SMILES		
 0434_00244		C9H11NO2	11.6		missing SMILES		

@@ -1,11 +1,12 @@
 column:
   name: Merck Supelco Ascentis Express C18
-  id: 1
+  id: 2.1
   temperature: 40
   flowrate: 0.3
   usp.code: L1
   length: 100
-  particle.size: '1.7'
+  particle.size: '2.7'
+  t0: 0.6
 eluent:
   A:
     h2o:
@@ -17,7 +18,7 @@ eluent:
     nh4ac:
       value: 5
       unit: mM
-    pH: 7
+    pH: 8
   B:
     h2o:
       value: 0

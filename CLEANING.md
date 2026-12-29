@@ -40,12 +40,13 @@ Principles:
 | Deleted: subset of 0186 (SMRT) | 0209 (247 entries) |
 | Deleted: copy of 0228 | 0225 (999 entries) |
 | Flagged near-copies `DUPLICATE_DATASET` | 0416 (~0219), 0425 (~0383), 0436 (~0382) |
-| Flagged scrambled/suspicious retention times | 0432, 0435 (`RT_ORDER_SCRAMBLED`); 0206, 0395, 0420, 0431 (`RT_PATTERN_SUSPICIOUS`) |
+| Flagged suspicious retention times (`RT_PATTERN_SUSPICIOUS`) | 0206, 0395, 0420, 0431 |
+| Re-imported from the supplement of the publication (retention times were scrambled) | 0432 (233 entries), 0435 (410 entries), see [#238](https://github.com/michaelwitting/RepoRT/issues/238) |
 | Flagged with reason (paper criteria) | `FEW_COMPOUNDS` 13, `LOW_GRADIENT_COVERAGE` 23, `RT_ORDER_CONFLICTS` 2, `STEP_GRADIENT` 1 |
 | Missing pH | 0392–0438 `ESSENTIAL_METADATA_FEATURES_UNAVAILABLE` (removed again where the pH could be estimated, see [Eluent pH](#eluent-ph)) |
 
 Deleted IDs are not reassigned. The kept dataset notes the removed copies in its
-`comment`. In total, 49 datasets are excluded from training and evaluation (41
+`comment`. In total, 47 datasets are excluded from training and evaluation (41
 before); 88 lack essential metadata (95 before). New column `sibling_datasets`
 in `studies.tsv`: datasets measured on the same system (e.g. ESI+/ESI−).
 
@@ -60,8 +61,8 @@ in `studies.tsv`: datasets measured on the same system (e.g. ESI+/ESI−).
 | Deleted duplicates with wrong structure (10× MEVALONATE in BGC, 0045_00010) | 11 |
 | Marked as `doublet` (0403, 0417) | 8 |
 
-718 entries carry flags in total. Datasets flagged `RT_ORDER_SCRAMBLED` or
-`RT_PATTERN_SUSPICIOUS` and 0186 have no entry flags.
+718 entries carry flags in total. Datasets flagged `RT_PATTERN_SUSPICIOUS`
+and 0186 have no entry flags; the re-imported 0432 and 0435 were not checked for them.
 
 ## Corrections
 
@@ -75,6 +76,8 @@ in `studies.tsv`: datasets measured on the same system (e.g. ESI+/ESI−).
 | Names: 4× BETA-ALANINE (BGC) | 4 |
 | 0228 entries (from the deleted copy 0225) | 2 |
 | 0005: column ID typo | – |
+| 0432–0435: column inner diameter (0432: 1 → 2.1 mm), particle size (0432: 1.7 → 2.7 µm), t0 from publication (0.6 / 1.0 min); 0434: ammonium formate instead of acetate | – |
+| 0433_00153, 0434_00239: tryptophol instead of tryptophanol | 2 |
 
 LYXOSE (BGC) has no PubChem CID, so that no stereochemistry is added.
 172 formula entries that differ from the structure only by charge (salts,
@@ -82,8 +85,8 @@ ions) were left as they are.
 
 ## Eluent pH
 
-Missing pH values (empty or 0) of RP eluents with additives were estimated: 67
-datasets, eluent A in 65, eluent B in 48. Eluents without additives (pure
+Missing pH values (empty or 0) of RP eluents with additives were added: 67
+datasets, eluent A in 65, eluent B in 48; estimated in 63 of them. Eluents without additives (pure
 organic solvent) were left empty. The comment in `<id>_info.tsv` notes "pH of
 eluent … added during cleaning (estimated)". Where the pH was the only missing
 essential metadata (HSM and Tanaka parameters available),
@@ -92,7 +95,12 @@ essential metadata (HSM and Tanaka parameters available),
 Remaining missing pH values are stored as empty instead of 0 (also the default
 of the preprocessing for missing pH columns).
 
-Source: the most frequent value reported for the same eluent composition in
+Exception: 0432–0435 (Bruderer et al., 10.1016/j.jchromb.2017.07.016) have the pH stated
+in the publication: 3 for 0433 and 0434 (ammonium formate, adjusted with formic
+acid), 8 for 0432 and 0435 (ammonium acetate, adjusted with ammonium hydroxide).
+Their comment notes "(from the publication)" instead of "(estimated)".
+
+Source of the estimates: the most frequent value reported for the same eluent composition in
 RepoRT, Metabolomics Workbench and MetaboLights; otherwise calculated.
 
 | pH A / B | Additive | Source |

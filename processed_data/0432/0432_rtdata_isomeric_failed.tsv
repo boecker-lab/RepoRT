@@ -1,115 +1,99 @@
 id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std
-0432_00001		C4H11NO2	0.6		missing SMILES		
-0432_00002		C2H7NO2S	0.6		missing SMILES		
-0432_00004		C2H5O5P	0.6		missing SMILES		
-0432_00005		C4H9NO2	0.6		missing SMILES		
-0432_00006		C8H12N2O2	0.6		missing SMILES		
-0432_00008		C5H11NO3S	0.6		missing SMILES		
-0432_00010		C6H13NO2	0.6		missing SMILES		
-0432_00011		C8H8O4	0.6		missing SMILES		
-0432_00012		C5H8O4	0.6		missing SMILES		
-0432_00013		C7H13NO3	0.6		missing SMILES		
-0432_00014		C12H14N2O2	0.6		missing SMILES		
-0432_00015		C15H25NO3	0.6		missing SMILES		
-0432_00018		C10H9NO2	0.6		missing SMILES		
-0432_00020		C17H21NO	0.6		missing SMILES		
-0432_00021		C15H10O6	0.6		missing SMILES		
-0432_00023		C13H18O2	0.6		missing SMILES		
-0432_00024		C34H38N4O4	0.6		missing SMILES		
-0432_00026		C5H8O3	0.6		missing SMILES		
-0432_00029		C3H4O4	0.6		missing SMILES		
-0432_00030		C6H8O5	0.6		missing SMILES		
-0432_00031		C5H9N3	0.7		missing SMILES		
-0432_00037		C3H9O6P	0.7		missing SMILES		
-0432_00039		C3H7NO2	0.7		missing SMILES		
-0432_00041		C7H8N2O	0.7		missing SMILES		
-0432_00045		C4H8N4O4	0.7		missing SMILES		
-0432_00048		C6H13NO2	0.7		missing SMILES		
-0432_00049		C10H12N2O4	0.7		missing SMILES		
-0432_00050		C8H11NO3	0.7		missing SMILES		
-0432_00056		C4H10O3PS	0.7		missing SMILES		
-0432_00057		C7H9N5	0.7		missing SMILES		
-0432_00058		C8H9NO2	0.7		missing SMILES		
-0432_00059		C7H7NO2	0.7		missing SMILES		
-0432_00061		C7H12O3	0.7		missing SMILES		
-0432_00062		C8H6O4	0.7		missing SMILES		
-0432_00063		C9H9NO3	0.7		missing SMILES		
-0432_00065		C7H12O4	0.7		missing SMILES		
-0432_00067		C10H14O4	0.7		missing SMILES		
-0432_00068		C15H10O6	0.7		missing SMILES		
-0432_00071		C34H38N4O6	0.7		missing SMILES		
-0432_00072		C16H30O4	0.7		missing SMILES		
-0432_00075		C8H6O3	0.7		missing SMILES		
-0432_00076		C9H10O4	0.7		missing SMILES		
-0432_00077		C17H34O2	0.7		missing SMILES		
-0432_00079		C6H10O3	0.7		missing SMILES		
-0432_00082		C7H6O4	0.7		missing SMILES		
-0432_00084		C9H10O4	0.7		missing SMILES		
-0432_00085		C7H8O2	0.7		missing SMILES		
-0432_00095		C4H6O2	0.7		missing SMILES		
-0432_00096		C8H16O2	0.7		missing SMILES		
-0432_00102		C4H6N2O2	0.7		missing SMILES		
-0432_00104		C11H11NO3	0.8		missing SMILES		
-0432_00105		C9H11NO2	0.8		missing SMILES		
-0432_00106		C3H7O7P	0.9		missing SMILES		
-0432_00110		C6H8O7	0.9		missing SMILES		
-0432_00114		C9H16O4	1		missing SMILES		
-0432_00116		C9H8O4	1		missing SMILES		
-0432_00117		C5H6O5	1		missing SMILES		
-0432_00119		C5H8O3	1.1		missing SMILES		
-0432_00121		C9H9NO4	1.2		missing SMILES		
-0432_00122		C5H9NO3	1.3		missing SMILES		
-0432_00123		C2H6O2S	1.3		missing SMILES		
-0432_00124		C4H9NO2	1.4		missing SMILES		
-0432_00129		C5H5N5	1.6		missing SMILES		
-0432_00132		C5H11N3O2	1.7		missing SMILES		
-0432_00133		C9H13NO3	1.7		missing SMILES		
-0432_00136		C20H40O2	1.8		missing SMILES		
-0432_00141		C6H7N5	2		missing SMILES		
-0432_00144		C4H7NO3	2.3		missing SMILES		
-0432_00145		C9H10O2	2.3		missing SMILES		
-0432_00148		C10H12O3	2.6		missing SMILES		
-0432_00150		C10H12O2	2.8		missing SMILES		
-0432_00151		C10H9NO3	3.3		missing SMILES		
-0432_00152		C6H12O3	3.4		missing SMILES		
-0432_00153		C9H13NO2	3.5		missing SMILES		
-0432_00154		C9H8O4	3.6		missing SMILES		
-0432_00155		C18H34O4	3.6		missing SMILES		
-0432_00156		C11H13NO2	3.9		missing SMILES		
-0432_00157		C5H11NO2	4		missing SMILES		
-0432_00158		C8H8O3	4.1		missing SMILES		
-0432_00159		C6H14N2O	4.4		missing SMILES		
-0432_00161		C4H7NO	4.6		missing SMILES		
-0432_00162		C5H5NO2	4.7		missing SMILES		
-0432_00164		C8H11NO3	5.2		missing SMILES		
-0432_00165		C9H10N2O3	5.3		missing SMILES		
-0432_00166		C8H8O3	5.3		missing SMILES		
-0432_00168		C6H7N5	6.1		missing SMILES		
-0432_00169		C11H14N2O	6.1		missing SMILES		
-0432_00170		C10H13NO4	6.2		missing SMILES		
-0432_00172		C12H24O3	7.1		missing SMILES		
-0432_00173		C7H12O4	7.4		missing SMILES		
-0432_00174		C7H6O3	7.4		missing SMILES		
-0432_00176		C11H11NO2	7.7		missing SMILES		
-0432_00177		C6H10O4	7.9		missing SMILES		
-0432_00178		C15H10O7	8.2		missing SMILES		
-0432_00179		C10H11NO3	8.3		missing SMILES		
-0432_00181		C5H4O3	9.2		missing SMILES		
-0432_00182		C15H14O5	9.4		missing SMILES		
-0432_00183		C36H38N4O8	9.7		missing SMILES		
-0432_00185		C7H5NO4	9.9		missing SMILES		
-0432_00186		C10H11NO3	10.2		missing SMILES		
-0432_00190		C6H10O3	11.4		missing SMILES		
-0432_00191		C7H6O4	11.5		missing SMILES		
-0432_00194		C5H10O3	13.2		missing SMILES		
-0432_00195		C3H7NO2	13.4		missing SMILES		
-0432_00196		C10H7NO2	13.5		missing SMILES		
-0432_00201		C3H8N2O2	14.1		missing SMILES		
-0432_00202		C12H24O3	14.1		missing SMILES		
-0432_00205		C7H6O3	15.1		missing SMILES		
-0432_00208		C7H8N4O3	16.1		missing SMILES		
-0432_00209		C18H36O2	17.4		missing SMILES		
-0432_00210		C6H8N2O2	17.7		missing SMILES		
-0432_00212		C8H10N4O3	18.3		missing SMILES		
-0432_00213		C13H24O4	18.6		missing SMILES		
-0432_00216		C10H18O4	20.8		missing SMILES		
+0432_00002	Isocitric acid	C6H8O7	0.6		missing SMILES		
+0432_00004	2-Amino-3-phosphonopropionic acid	C3H8NO5P	0.6		missing SMILES		
+0432_00005	3-Phosphoglyceric acid	C3H7O7P	0.6		missing SMILES		
+0432_00007	Citric acid	C6H8O7	0.6		missing SMILES		
+0432_00013	Glutaric acid	C5H8O4	0.6		missing SMILES		
+0432_00016	Itaconic acid	C5H6O4	0.6		missing SMILES		
+0432_00020	Methylsuccinic acid	C5H8O4	0.6		missing SMILES		
+0432_00021	Phosphonoacetate	C2H5O5P	0.6		missing SMILES		
+0432_00022	Phosphoserine	C3H8NO6P	0.6		missing SMILES		
+0432_00023	Quinolinic acid	C7H5NO4	0.6		missing SMILES		
+0432_00024	Succinic acid	C4H6O4	0.6		missing SMILES		
+0432_00029	Dimethylmalonic acid	C5H8O4	0.6		missing SMILES		
+0432_00034	m-Aminobenzoic acid	C7H7NO2	0.7		missing SMILES		
+0432_00035	Pyrrole-2-carboxylic acid	C5H5NO2	0.7		missing SMILES		
+0432_00036	9-Methyluric acid	C6H6N4O3	0.7		missing SMILES		
+0432_00037	Creatinine	C4H7N3O	0.7		missing SMILES		
+0432_00038	Pipecolic acid	C6H11NO2	0.7		missing SMILES		
+0432_00040	Succinylacetone	C7H10O4	0.7		missing SMILES		
+0432_00041	4-Aminohippuric acid	C9H10N2O3	0.7		missing SMILES		
+0432_00047	Beta-Alanine	C3H7NO2	0.7		missing SMILES		
+0432_00052	Gamma-Aminobutyric acid	C4H9NO2	0.7		missing SMILES		
+0432_00053	Hypotaurine	C2H7NO2S	0.7		missing SMILES		
+0432_00062	Taurine	C2H7NO3S	0.7		missing SMILES		
+0432_00063	3-Aminoisobutanoic acid	C4H9NO2	0.7		missing SMILES		
+0432_00064	3-Pyridylacetic acid	C7H7NO2	0.7		missing SMILES		
+0432_00065	6-Hydroxynicotinic acid	C6H5NO3	0.7		missing SMILES		
+0432_00066	Acetylglycine	C4H7NO3	0.7		missing SMILES		
+0432_00073	Imidazoleacetic acid	C5H6N2O2	0.7		missing SMILES		
+0432_00081	Phthalic acid	C8H6O4	0.7		missing SMILES		
+0432_00082	Pyrrolidonecarboxylic acid	C5H7NO3	0.7		missing SMILES		
+0432_00086	4-Guanidinobutanoic acid	C5H11N3O2	0.7		missing SMILES		
+0432_00087	4-Hydroxybenzoic acid	C7H6O3	0.7		missing SMILES		
+0432_00089	Aminocaproic acid	C6H13NO2	0.7		missing SMILES		
+0432_00098	p-Aminobenzoic acid	C7H7NO2	0.7		missing SMILES		
+0432_00103	Pyridoxal 5'-phosphate	C8H10NO6P	0.7		missing SMILES		
+0432_00106	Glycerophosphocholine	C8H20NO6P	0.7		missing SMILES		
+0432_00107	Isoxanthopterin	C6H5N5O2	0.7		missing SMILES		
+0432_00110	Nicotinic acid	C6H5NO2	0.8		missing SMILES		
+0432_00111	Azelaic acid	C9H16O4	0.8		missing SMILES		
+0432_00114	Pyridoxamine	C8H12N2O2	0.9		missing SMILES		
+0432_00115	Beta-Leucine	C6H13NO2	0.9		missing SMILES		
+0432_00117	1,9-Dimethyluric acid	C7H8N4O3	0.9		missing SMILES		
+0432_00118	Hydroxykynurenine	C10H12N2O4	1		missing SMILES		
+0432_00120	4-Hydroxy-3-methylbenzoic acid	C8H8O3	1		missing SMILES		
+0432_00123	Pantothenic acid	C9H17NO5	1		missing SMILES		
+0432_00124	Normetanephrine	C9H13NO3	1		missing SMILES		
+0432_00127	2-Aminobenzoic acid	C7H7NO2	1.2		missing SMILES		
+0432_00130	3-Methoxytyrosine	C10H13NO4	1.3		missing SMILES		
+0432_00132	Thymine	C5H6N2O2	1.4		missing SMILES		
+0432_00133	Purine	C5H4N4	1.4		missing SMILES		
+0432_00135	1,3-Dimethyluric acid	C7H8N4O3	1.5		missing SMILES		
+0432_00137	o-Tyrosine	C9H11NO3	1.6		missing SMILES		
+0432_00139	Indole-3-carboxylic acid	C9H7NO2	1.6		missing SMILES		
+0432_00142	Sebacic acid	C10H18O4	1.7		missing SMILES		
+0432_00145	Isovalerylglycine	C7H13NO3	1.8		missing SMILES		
+0432_00146	Adenosine 2',3'-cyclic phosphate	C10H12N5O6P	1.8		missing SMILES		
+0432_00148	p-Anisic acid	C8H8O3	1.9		missing SMILES		
+0432_00149	Diethylthiophosphate	C4H11O3PS	2		missing SMILES		
+0432_00151	Salicylic acid	C7H6O3	2.2		missing SMILES		
+0432_00152	1,3,7-Trimethyluric acid	C8H10N4O3	2.3		missing SMILES		
+0432_00155	Hydrochlorothiazide	C7H8ClN3O4S2	2.4		missing SMILES		
+0432_00158	Acetaminophen	C8H9NO2	2.6		missing SMILES		
+0432_00159	Indolelactic acid	C11H11NO3	2.6		missing SMILES		
+0432_00161	Phenylacetylglycine	C10H11NO3	2.8		missing SMILES		
+0432_00164	Undecanedioic acid	C11H20O4	3.4		missing SMILES		
+0432_00167	Hydrocinnamic acid	C9H10O2	3.6		missing SMILES		
+0432_00168	Quinaldic acid	C10H7NO2	3.8		missing SMILES		
+0432_00170	Tryptamine	C10H12N2	4		missing SMILES		
+0432_00171	N-Acetylserotonin	C12H14N2O2	4.1		missing SMILES		
+0432_00172	5-Methoxytryptamine	C11H14N2O	4.4		missing SMILES		
+0432_00173	3-Cresotinic acid	C8H8O3	4.4		missing SMILES		
+0432_00174	3-Methoxybenzenepropanoic acid	C10H12O3	4.6		missing SMILES		
+0432_00176	4-Ethylbenzoic acid	C9H10O2	5.1		missing SMILES		
+0432_00177	6-Dimethylaminopurine	C7H9N5	5.2		missing SMILES		
+0432_00179	3-Phenylbutyric acid	C10H12O2	5.3		missing SMILES		
+0432_00180	2-Phenylbutyric acid	C10H12O2	5.7		missing SMILES		
+0432_00185	Furosemide	C12H11ClN2O5S	6.8		missing SMILES		
+0432_00186	5-Methoxytryptophol	C11H13NO2	7.1		missing SMILES		
+0432_00187	Triamterene	C12H11N7	7.4		missing SMILES		
+0432_00188	Melatonin	C13H16N2O2	7.4		missing SMILES		
+0432_00189	Tryptophol	C10H11NO	7.4		missing SMILES		
+0432_00191	1,11-Undecanedicarboxylic acid	C13H24O4	7.9		missing SMILES		
+0432_00193	Perillic acid	C10H14O2	8.3		missing SMILES		
+0432_00197	Daidzein	C15H10O4	9.4		missing SMILES		
+0432_00199	Indoxyl	C8H7NO	9.8		missing SMILES		
+0432_00200	Tetradecanedioic acid	C14H26O4	9.9		missing SMILES		
+0432_00201	Genistein	C15H10O5	10.2		missing SMILES		
+0432_00202	Phloretin	C15H14O5	10.6		missing SMILES		
+0432_00204	Kaempferol	C15H10O6	11.2		missing SMILES		
+0432_00206	Omeprazole	C17H19N3O3S	11.5		missing SMILES		
+0432_00208	Ibuprofen	C13H18O2	12.5		missing SMILES		
+0432_00209	Lansoprazole	C16H14F3N3O2S	12.6		missing SMILES		
+0432_00210	Hexadecanedioic acid	C16H30O4	12.9		missing SMILES		
+0432_00217	Hematoporphyrin IX	C34H38N4O6	14		missing SMILES		
+0432_00218	3-Hydroxydodecanoic acid	C12H24O3	14.1		missing SMILES		
+0432_00222	Octadecanedioic acid	C18H34O4	15.1		missing SMILES		
+0432_00231	Mesoporphyrin IX	C34H38N4O4	18.7		missing SMILES		
+0432_00233	Nonadecanoic acid	C19H38O2	20.8		missing SMILES		

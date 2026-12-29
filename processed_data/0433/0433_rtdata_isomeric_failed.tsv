@@ -70,6 +70,7 @@ id	name	formula	rt	smiles.std	status	inchi.std	inchikey.std	model.flags
 0433_00150		C11H13NO2	7.1		missing SMILES			
 0433_00151		C8H14O4	7.2		missing SMILES			
 0433_00152		C13H16N2O2	7.4		missing SMILES			
+0433_00153	Tryptophol	C10H11NO	7.4		missing SMILES			
 0433_00154		C14H6O8	8.3		missing SMILES			
 0433_00155		C9H11NO2	8.4		missing SMILES			
 0433_00157		C11H11NO2	9.2		missing SMILES			

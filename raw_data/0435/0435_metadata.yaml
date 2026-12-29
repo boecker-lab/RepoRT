@@ -6,6 +6,7 @@ column:
   usp.code: L1
   length: 150
   particle.size: '2.5'
+  t0: 1.0
 eluent:
   A:
     h2o:
@@ -17,7 +18,7 @@ eluent:
     nh4ac:
       value: 5
       unit: mM
-    pH: 7
+    pH: 8
   B:
     h2o:
       value: 0

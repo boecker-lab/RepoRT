@@ -288,7 +288,7 @@ are described in [Kretschmer et al., Nat Methods 2026](https://doi.org/10.1038/s
 |LOW_GRADIENT_COVERAGE                  |Retention times only recorded for a small section of the gradient |
 |RT_ORDER_CONFLICTS                     |Suspiciously many retention order conflicts with datasets measured under nominally identical setup (0056, 0057) |
 |STEP_GRADIENT                          |Step-wise instead of ramp gradient (0024)                   |
-|RT_ORDER_SCRAMBLED                     |Retention order neither matches predictions nor another dataset of the same study on the same column (0432, 0435) |
+|RT_ORDER_SCRAMBLED                     |Retention order neither matches predictions nor another dataset of the same study on the same column (currently none; 0432 and 0435 were re-imported) |
 |RT_PATTERN_SUSPICIOUS                  |Retention times barely correlate with predictions and other datasets, e.g. few distinct values or no early eluting compounds (0206, 0395, 0420, 0431) |
 |DUPLICATE_DATASET                      |Near-copy of another dataset, given in the column comment (0416, 0425, 0436); exact copies are removed |
 |ESSENTIAL_METADATA_FEATURES_UNAVAILABLE|pH, HSM or Tanaka parameters missing; only usable for models that do not need them |
