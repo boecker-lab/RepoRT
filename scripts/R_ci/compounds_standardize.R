@@ -174,14 +174,6 @@ for(data_folder in data_folders) {
 
   }
 
-  # flag doublets by standardized structure (process_dups.py only compares raw SMILES)
-  doublet_ids <- smiles_canonical_std %>%
-    filter(duplicated(smiles.std) | duplicated(smiles.std, fromLast = TRUE)) %>% pull(id)
-  rt_data <- rt_data %>% mutate(comment = ifelse(
-    id %in% doublet_ids, sapply(comment, add_comment, item = "doublet", USE.NAMES = F), comment))
-  smiles_canonical_std <- smiles_canonical_std %>% mutate(comment = ifelse(
-    id %in% doublet_ids, sapply(comment, add_comment, item = "doublet", USE.NAMES = F), comment))
-
   if(nrow(smiles_canonical_failed) > 0) {
 
     smiles_canonical_failed <- smiles_canonical_failed %>%
@@ -308,6 +300,21 @@ for(data_folder in data_folders) {
   # remove temp files ----------------------------------------------------------
   for (temp_file in c("tempiso.tsv", "tempiso.tsv_standardized", "tempiso.tsv_failed"))
     if (file.exists(temp_file)) file.remove(temp_file)
+
+  # flag doublets by most specific standardized structure (isomeric if available, else canonical, like process_dups.py)
+  smiles_key <- rt_data_canonical_success %>%
+    select(id, can = smiles.std) %>%
+    full_join(rt_data_isomeric_success %>% select(id, iso = smiles.std), by = "id") %>%
+    mutate(key = coalesce(iso, can)) %>%
+    filter(!is.na(key))
+  doublet_ids <- smiles_key %>%
+    filter(duplicated(key) | duplicated(key, fromLast = TRUE)) %>% pull(id)
+  if (length(doublet_ids) > 0) {
+    rt_data_canonical_success <- rt_data_canonical_success %>% mutate(comment = ifelse(
+      id %in% doublet_ids, sapply(comment, add_comment, item = "doublet", USE.NAMES = F), comment))
+    rt_data_isomeric_success <- rt_data_isomeric_success %>% mutate(comment = ifelse(
+      id %in% doublet_ids, sapply(comment, add_comment, item = "doublet", USE.NAMES = F), comment))
+  }
 
   # ============================================================================
   # write results
